@@ -1,7 +1,7 @@
 
 const OWNER = "beans-jusfine";
 const REPO = "nero-linux";
-const TAG = "arch-latest-fcf9e9d8b2f37d1b";
+const TAG = "arch-20261204-1747";
 const ASSET = "arch.erofs";
 
 export default {
