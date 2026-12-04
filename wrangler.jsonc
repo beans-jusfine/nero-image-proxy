@@ -1,0 +1,6 @@
+
+{
+  "name": "nero-image-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-04"
+}
